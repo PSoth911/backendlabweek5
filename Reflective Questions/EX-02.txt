@@ -1,0 +1,39 @@
+1. How do sub-resource routes like /journalists/:id/articles help in designing a clear and organized API?
+
+Sub-resource routes clearly represent relationships between resources. The route /journalists/:id/articles immediately shows that the articles belong to a specific journalist. This improves readability, organization, and maintainability of the API.
+
+2. What challenges did you face when managing multiple filter states (journalist and category) in React?
+
+The main challenge was ensuring that both filter states remained synchronized and correctly updated the displayed articles. Multiple state changes can trigger additional renders, so careful state management is required to avoid inconsistencies.
+
+3. What would be the advantages and disadvantages of handling the filtering entirely on the frontend versus using API-based filtering?
+
+Frontend Filtering
+
+Advantages:
+Faster after data is loaded.
+Fewer API requests.
+Disadvantages:
+Requires loading all data.
+Poor performance with large datasets.
+
+API-Based Filtering
+
+Advantages:
+Better performance for large datasets.
+Smaller data transfer.
+More scalable.
+Disadvantages:
+More API requests.
+Additional backend implementation.
+4. If you needed to allow filtering by both journalist and category at the same time on the backend, how would you modify the API structure?
+
+I would use query parameters:
+
+GET /articles?journalistId=1&categoryId=2
+
+The backend would check the provided parameters and return only articles that match both conditions. This approach is flexible and easy to extend with additional filters.
+
+5. How did this exercise help you understand the interaction between React state, form controls, and RESTful API data?
+
+This exercise showed how user interactions update React state, which can trigger API requests. The returned data is then stored in state and rendered on the UI. It demonstrated the complete flow between form controls, state management, API communication, and dynamic rendering.

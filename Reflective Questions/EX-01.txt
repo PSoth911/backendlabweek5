@@ -1,0 +1,11 @@
+1. How did using useEffect() and axios help separate logic from UI?
+
+useEffect() allows API calls to run after the component renders, while Axios handles communication with the server. This keeps data-fetching logic separate from the UI code, making components easier to read, maintain, and reuse.
+
+2. What state challenges did you face while managing form input and API response?
+
+Managing multiple form fields required keeping state synchronized with user input. Another challenge was updating the UI after receiving API responses and handling loading or error states properly.
+
+3. How does REST structure help React developers write cleaner frontend code?
+
+REST APIs provide predictable endpoints for CRUD operations. React developers can easily map GET, POST, PUT, and DELETE requests to frontend actions, resulting in more organized and maintainable code.
